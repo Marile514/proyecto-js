@@ -1,1 +1,2 @@
 ¡Hola, qué onda todo el mundo!
+Estoy tratando de aprender git lo más posible.
