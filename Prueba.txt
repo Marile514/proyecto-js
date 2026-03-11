@@ -1,2 +1,2 @@
-¡Hola, qué onda todo el mundo!
+¡Hola, HTML!
 Estoy tratando de aprender git lo más posible.
